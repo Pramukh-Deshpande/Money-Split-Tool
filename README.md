@@ -1,3 +1,5 @@
+## About This Project
+Explored and customized a full-stack expense splitting tool built using modern web technologies (React, Node.js, Express, MongoDB).
 # FairSplit
 
 [![code style: prettier](https://img.shields.io/badge/code_style-prettier-ff69b4.svg)](https://github.com/prettier/prettier)
